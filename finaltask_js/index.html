@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Store Dashboard</h1>
+
+    <div id="loading-state">Loading Products...</div>
+
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search products (e.g., shirt)...">
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="clothing">Clothing</option>
+            <option value="electronics">Electronics</option>
+            <option value="home">Home</option>
+        </select>
+        <h2>🛒 Cart: <span id="cartCount">0</span></h2>
+    </div>
+
+    <div class="stats-board">
+        <div class="stat-box">Total Products<br><b id="stat-total">0</b></div>
+        <div class="stat-box">Average Price<br><b id="stat-avg">$0</b></div>
+        <div class="stat-box">Highest Price<br><b id="stat-high">-</b></div>
+        <div class="stat-box">Lowest Price<br><b id="stat-low">-</b></div>
+    </div>
+
+    <div class="product-grid" id="productContainer"></div>
+
+    <div class="cart-container">
+        <h2>Your Cart Items</h2>
+        <div id="cartList">No items in cart yet.</div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

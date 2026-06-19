@@ -1,0 +1,96 @@
+create database notes_db;
+
+use notes_db;
+
+create table notes (
+    note_id int auto_increment primary key,
+    title varchar(100),
+    content text,
+    created_at datetime
+);
+
+create view notes_view as
+select note_id, title, created_at
+from notes;
+
+import mysql.connector
+from datetime import datetime
+
+db = mysql.connector.connect(
+    host="127.0.0.1",
+    user="root",
+    password="12345",
+    database="notes_db"
+)
+
+cur = db.cursor()
+
+def create_note():
+    heading = input("Enter note title: ")
+    body = input("Enter note content: ")
+    time_now = datetime.now()
+    sql = "insert into notes (title, content, created_at) values (%s, %s, %s)"
+    cur.execute(sql, (heading, body, time_now))
+    db.commit()
+    print("Note saved")
+
+def display_notes():
+    cur.execute("select * from notes order by title")
+    data = cur.fetchall()
+    print("\nNotes List:")
+    for item in data:
+        print(item)
+
+def find_note():
+    key = input("Search title: ")
+    sql = "select * from notes where title like %s"
+    cur.execute(sql, ("%" + key + "%",))
+    result = cur.fetchall()
+    for item in result:
+        print(item)
+
+def edit_note():
+    nid = input("Enter note id: ")
+    new_title = input("New title: ")
+    new_content = input("New content: ")
+    sql = "update notes set title=%s, content=%s where note_id=%s"
+    cur.execute(sql, (new_title, new_content, nid))
+    db.commit()
+    print("Note updated successfully")
+
+def remove_note():
+    nid = input("Enter note id to delete: ")
+    sql = "delete from notes where note_id=%s"
+    cur.execute(sql, (nid,))
+    db.commit()
+    print("Note removed")
+
+while True:
+    print("\n--- Notes Menu ---")
+    print("1. Create Note")
+    print("2. Show Notes")
+    print("3. Find Note")
+    print("4. Edit Note")
+    print("5. Remove Note")
+    print("6. Exit")
+
+    option = input("Choose option: ")
+
+    if option == "1":
+        create_note()
+    elif option == "2":
+        display_notes()
+    elif option == "3":
+        find_note()
+    elif option == "4":
+        edit_note()
+    elif option == "5":
+        remove_note()
+    elif option == "6":
+        print("Closing program...")
+        break
+    else:
+        print("Please enter a valid option")
+
+cur.close()
+db.close()

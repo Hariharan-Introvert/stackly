@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HariHaran - Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="./Assets/profilepic.jpg" alt="Profile Logo" class="hero-img">
+            <h1>Hello, I'm <span class="highlight">HariHaran</span></h1>
+            <p>Python Fullstack Developer | HTML & CSS</p>
+            <a href="#" class="btn btn-yellow">Download CV</a>
+        </div>
+    </section>
+
+    <section id="about" class="section text-center">
+        <h2>About Me</h2>
+        <p>I am a passionate Python Fullstack Developer who loves building responsive and clean UI designs.</p>
+    </section>
+
+    <section id="skills" class="section text-center bg-light">
+        <h2>My Skills</h2>
+        <div class="flex-container skills-container">
+            <div class="box">HTML</div>
+            <div class="box">CSS3</div>
+            <div class="box">JS</div>
+            <div class="box">Python</div>
+        </div>
+    </section>
+
+    <section id="projects" class="section text-center">
+        <h2>Projects</h2>
+        <div class="flex-container projects-container">
+            <div class="box project-box">
+                <strong>Portfolio Website</strong><br>
+                <small>Responsive portfolio using HTML & CSS.</small>
+            </div>
+            <div class="box project-box">
+                <strong>Landing Page</strong><br>
+                <small>Modern landing page design.</small>
+            </div>
+            <div class="box project-box">
+                <strong>Image Gallery</strong><br>
+                <small>Grid-based image gallery.</small>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section text-center bg-light">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-yellow btn-full">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 MyPortfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

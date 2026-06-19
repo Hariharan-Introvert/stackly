@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Store API Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🛍️ FakeStore</div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search products...">
+        </div>
+        <div class="cart-toggle" id="cartToggleBtn">
+            🛒 Cart <span id="cartBadge" class="badge">0</span>
+        </div>
+    </header>
+
+    <nav id="categoryNav" class="category-nav">
+        </nav>
+
+    <main>
+        <div id="loading" class="loading">Loading amazing products...</div>
+        <div id="productGrid" class="product-grid"></div>
+    </main>
+
+    <div id="cartSidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="closeCartBtn" class="close-btn">✖</button>
+        </div>
+        <div id="cartItems" class="cart-items">
+            <div class="empty-cart">Your cart is empty.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cartTotal" class="total-price">$0.00</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <div id="cartOverlay" class="cart-overlay"></div>
+
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

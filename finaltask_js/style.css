@@ -1,0 +1,134 @@
+/* === CSS STYLING === */
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f4f9; 
+    margin: 0; 
+    padding: 20px; 
+}
+
+h1, h2, h3 { 
+    color: #333; 
+}
+
+/* Header & Controls */
+.controls { 
+    display: flex; 
+    gap: 15px; 
+    margin-bottom: 20px; 
+    background: white; 
+    padding: 15px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+input, select, button { 
+    padding: 10px; 
+    border-radius: 5px; 
+    border: 1px solid #ccc; 
+    font-size: 16px; 
+}
+
+/* Stats Board */
+.stats-board { 
+    display: flex; 
+    gap: 15px; 
+    margin-bottom: 20px; 
+}
+
+.stat-box { 
+    flex: 1; 
+    background: #2c3e50; 
+    color: white; 
+    padding: 15px; 
+    border-radius: 8px; 
+    text-align: center; 
+}
+
+/* Loading State */
+#loading-state { 
+    font-size: 18px; 
+    font-weight: bold; 
+    color: #e67e22; 
+    margin-bottom: 15px; 
+}
+
+/* Product Grid */
+.product-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+    gap: 20px; 
+}
+
+.card { 
+    background: white; 
+    padding: 15px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    text-align: center; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between;
+}
+
+.card img { 
+    max-width: 100px; 
+    height: 100px; 
+    object-fit: contain; 
+    margin: 0 auto 15px; 
+}
+
+.card h3 { 
+    font-size: 16px; 
+    margin: 10px 0; 
+    height: 40px; 
+    overflow: hidden; 
+}
+
+.card p { 
+    margin: 5px 0; 
+    color: #666; 
+}
+
+.price { 
+    font-size: 18px; 
+    font-weight: bold; 
+    color: #27ae60; 
+}
+
+.add-btn { 
+    background: #3498db; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    margin-top: 10px; 
+    width: 100%; 
+    transition: 0.3s; 
+}
+
+.add-btn:hover { 
+    background: #2980b9; 
+}
+
+/* Cart Sidebar */
+.cart-container { 
+    margin-top: 40px; 
+    background: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+}
+
+.cart-item { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 10px; 
+    border-bottom: 1px solid #eee; 
+}
+
+.remove-btn { 
+    background: #e74c3c; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    padding: 5px 10px; 
+    border-radius: 3px; 
+}
